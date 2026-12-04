@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2710,
+   "url": "https://lostark.ru/news/2710-lost-ark-voyna-bogov-podrobnosti-izmeneniy-i-data-vyhoda",
+   "title": "«LOST ARK: Война богов» — подробности изменений и дата выхода",
+   "lead": "Узнайте, какие перемены ждут LOST ARK в крупнейшем обновлении!",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/4ef2daf54a76cd26c0f1718c8bd1595d.jpg",
+   "category": "Важное",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04T17:24:34+00:00",
+   "imageLocal": "assets/news/2710.jpg"
+  },
+  {
    "id": 2709,
    "url": "https://lostark.ru/news/2709-tehnicheskie-raboty-v-lost-ark-345",
    "title": "Технические работы в LOST ARK",
@@ -283,5 +294,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-02T11:17:41+00:00"
+ "checked": "2026-12-04T17:24:34+00:00"
 }
