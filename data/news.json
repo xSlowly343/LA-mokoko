@@ -9,7 +9,8 @@
    "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/6255e35daaa7d052a5b2867c3361583f.jpg",
    "category": "Изменения",
    "date": "2026-12-08",
-   "firstSeen": "2026-12-08T14:15:40+00:00"
+   "firstSeen": "2026-12-08T14:15:40+00:00",
+   "imageLocal": "assets/news/2711.jpg"
   },
   {
    "id": 2710,
@@ -304,5 +305,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-08T14:15:40+00:00"
+ "checked": "2026-12-09T00:52:14+00:00"
 }
