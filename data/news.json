@@ -2,6 +2,16 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2712,
+   "url": "https://lostark.ru/news/2712-sunduk-lunnye-shahmaty-v-markete-vk-play",
+   "title": "Сундук «Лунные шахматы» в Маркете VK Play",
+   "lead": "Ознакомьтесь с составом и узнайте подробнее, как воспользоваться предложением и получить товар.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/2dd04490a207785ffd260e6777121cee.jpg",
+   "category": "Акции",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-10T18:59:19+00:00"
+  },
+  {
    "id": 2711,
    "url": "https://lostark.ru/news/2711-tehnicheskie-raboty-v-lost-ark-346",
    "title": "Технические работы в LOST ARK",
@@ -305,5 +315,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-09T00:52:14+00:00"
+ "checked": "2026-12-10T18:59:19+00:00"
 }
