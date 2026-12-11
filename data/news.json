@@ -9,7 +9,8 @@
    "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/2dd04490a207785ffd260e6777121cee.jpg",
    "category": "Акции",
    "date": "2026-12-09",
-   "firstSeen": "2026-12-10T18:59:19+00:00"
+   "firstSeen": "2026-12-10T18:59:19+00:00",
+   "imageLocal": "assets/news/2712.jpg"
   },
   {
    "id": 2711,
@@ -315,5 +316,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-10T18:59:19+00:00"
+ "checked": "2026-12-11T09:42:39+00:00"
 }
