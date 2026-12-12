@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2713,
+   "url": "https://lostark.ru/news/2713-podrobnosti-obnovleniya-ekstremalnyy-rezhim-reyda-kazerosa-final",
+   "title": "Подробности обновления: экстремальный режим рейда Казероса «Финал»",
+   "lead": "Узнайте больше об экстремальном режиме рейда Казероса «Финал».",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/c0a02929c3bbd916caa2009c8ae7b966.jpg",
+   "category": "Обзоры",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-12T02:55:18+00:00",
+   "imageLocal": "assets/news/2713.jpg"
+  },
+  {
    "id": 2712,
    "url": "https://lostark.ru/news/2712-sunduk-lunnye-shahmaty-v-markete-vk-play",
    "title": "Сундук «Лунные шахматы» в Маркете VK Play",
@@ -316,5 +327,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-11T09:42:39+00:00"
+ "checked": "2026-12-12T02:55:18+00:00"
 }
