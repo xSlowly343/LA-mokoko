@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2714,
+   "url": "https://lostark.ru/news/2714-podrobnosti-obnovleniya-novye-igrovye-sobytiya-i-drugie-izmeneniya",
+   "title": "Подробности обновления: новое игровое событие и другие изменения",
+   "lead": "Узнайте о новом игровом событии, а также о других изменениях, которые ждут вас в обновлении.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/593714682e744750955003ff21f6f2d6.jpg",
+   "category": "Обзоры",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14T10:44:22+00:00",
+   "imageLocal": "assets/news/2714.jpg"
+  },
+  {
    "id": 2713,
    "url": "https://lostark.ru/news/2713-podrobnosti-obnovleniya-ekstremalnyy-rezhim-reyda-kazerosa-final",
    "title": "Подробности обновления: экстремальный режим рейда Казероса «Финал»",
@@ -327,5 +338,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-12T02:55:18+00:00"
+ "checked": "2026-12-14T10:44:22+00:00"
 }
