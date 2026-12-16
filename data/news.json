@@ -2,6 +2,39 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2720,
+   "url": "https://lostark.ru/news/2720-obnovlenie-zimnelese-uzhe-v-igre",
+   "title": "Обновление «Зимнелесье» уже в игре!",
+   "lead": "Вас ждут экстремальный режим рейда Казероса «Финал», игровое событие, изменения классов и умений, а также другие нововведения.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/1eb6473847ca2ee9ca1cea3820199ce0.jpg",
+   "category": "Важное",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16T14:56:41+00:00",
+   "imageLocal": "assets/news/2720.jpg"
+  },
+  {
+   "id": 2719,
+   "url": "https://lostark.ru/news/2719-podrobnosti-obnovleniya-novinki-v-magazine-82",
+   "title": "Подробности обновления: новинки в магазине",
+   "lead": "В игровом магазине обновился ассортимент: вас ждут новые товары и выгодные предложения!",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/87bc4526d84b75d31857413605e84706.jpg",
+   "category": "Обзоры",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16T14:56:41+00:00",
+   "imageLocal": "assets/news/2719.jpg"
+  },
+  {
+   "id": 2716,
+   "url": "https://lostark.ru/news/2716-rezultaty-planovyh-tehnicheskih-rabot-16-12-2026",
+   "title": "Результаты плановых технических работ 16.12.2026",
+   "lead": "Плановые технические работы завершены. Предлагаем ознакомиться со списком изменений.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/0a3c5fae8fb614c5f3900f20756adc7b.jpg",
+   "category": "Изменения",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16T14:56:41+00:00",
+   "imageLocal": "assets/news/2716.jpg"
+  },
+  {
    "id": 2717,
    "url": "https://lostark.ru/news/2717-tehnicheskie-raboty-v-lost-ark-347",
    "title": "Технические работы в LOST ARK",
@@ -9,7 +42,8 @@
    "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/10a2623f2c091d38f7a32c762d7091c4.jpg",
    "category": "Изменения",
    "date": "2026-12-15",
-   "firstSeen": "2026-12-16T03:41:44+00:00"
+   "firstSeen": "2026-12-16T03:41:44+00:00",
+   "imageLocal": "assets/news/2717.jpg"
   },
   {
    "id": 2715,
@@ -19,7 +53,8 @@
    "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/7c419f920ce2cbc9a26d299f17963810.jpg",
    "category": "Обзоры",
    "date": "2026-12-15",
-   "firstSeen": "2026-12-16T03:41:44+00:00"
+   "firstSeen": "2026-12-16T03:41:44+00:00",
+   "imageLocal": "assets/news/2715.jpg"
   },
   {
    "id": 2714,
@@ -358,5 +393,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-16T03:41:44+00:00"
+ "checked": "2026-12-16T14:56:41+00:00"
 }
