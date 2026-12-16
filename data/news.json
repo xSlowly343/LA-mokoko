@@ -2,6 +2,26 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2717,
+   "url": "https://lostark.ru/news/2717-tehnicheskie-raboty-v-lost-ark-347",
+   "title": "Технические работы в LOST ARK",
+   "lead": "16 декабря, с 05:59 до 15:00 мск в LOST ARK пройдут плановые технические работы.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/10a2623f2c091d38f7a32c762d7091c4.jpg",
+   "category": "Изменения",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-16T03:41:44+00:00"
+  },
+  {
+   "id": 2715,
+   "url": "https://lostark.ru/news/2715-podrobnosti-obnovleniya-izmeneniya-klassov-24",
+   "title": "Подробности обновления: изменения классов",
+   "lead": "В грядущем обновлении будут внесены изменения в умения, особенности, созвездия А.Р.К. и систему А.Р.К. различных классов.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/7c419f920ce2cbc9a26d299f17963810.jpg",
+   "category": "Обзоры",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-16T03:41:44+00:00"
+  },
+  {
    "id": 2714,
    "url": "https://lostark.ru/news/2714-podrobnosti-obnovleniya-novye-igrovye-sobytiya-i-drugie-izmeneniya",
    "title": "Подробности обновления: новое игровое событие и другие изменения",
@@ -338,5 +358,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-14T10:44:22+00:00"
+ "checked": "2026-12-16T03:41:44+00:00"
 }
