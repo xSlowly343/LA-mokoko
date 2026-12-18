@@ -2,6 +2,16 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2721,
+   "url": "https://lostark.ru/news/2721-sobytie-schastlivye-chasy-35",
+   "title": "Событие «Счастливые часы»",
+   "lead": "Заходите в LOST ARK в период события — и получите полезные награды!",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/635864c9f6f1a9d5da1602ab161d70d3.jpg",
+   "category": "События",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-18T15:43:24+00:00"
+  },
+  {
    "id": 2720,
    "url": "https://lostark.ru/news/2720-obnovlenie-zimnelese-uzhe-v-igre",
    "title": "Обновление «Зимнелесье» уже в игре!",
@@ -393,5 +403,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-16T14:56:41+00:00"
+ "checked": "2026-12-18T15:43:24+00:00"
 }
