@@ -1,9 +1,22 @@
 {
   "_comment": "Промокоды только с lostark.ru. until — дата техработ, до начала которых действует код.",
-  "updated": "2026-11-20",
+  "updated": "2026-12-22",
   "activateUrl": "https://lostark.ru/promocode",
   "inventoryUrl": "https://lostark.ru/inventory",
   "codes": [
+    {
+      "code": "JINGLEBEARS",
+      "set": "Набор «Зимние истории»",
+      "until": "2027-02-17",
+      "untilNote": "до начала технических работ 17 февраля 2027",
+      "items": [],
+      "check": true,
+      "sourceUrl": "https://lostark.ru/news/2723-podarki-k-snegoveyu",
+      "sourceTitle": "Подарки к Снеговею",
+      "sourceDate": "2026-12-22",
+      "auto": true,
+      "found": "2026-12-22T17:30:50+00:00"
+    },
     {
       "code": "ROCKYOURBODY",
       "set": "Подарок: Обновление «Летний триумф» уже в игре!",
@@ -85,6 +98,8 @@
     }
   ],
   "scannedNews": [
+    2724,
+    2723,
     2721,
     2720,
     2719,
