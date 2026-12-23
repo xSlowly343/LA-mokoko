@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2727,
+   "url": "https://lostark.ru/news/2727-izmeneniya-v-assortimente-magazina-i-vnutriigrovyh-aktivnostyah",
+   "title": "Изменения в ассортименте магазина и внутриигровых активностях",
+   "lead": "Рассказываем, какие товары скоро исчезнут из продажи, что случится с оставшимися днями различных премиум-статусов и что стоит успеть сделать заранее.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/8c73c12f429b796a462aa196dcaa799e.jpg",
+   "category": "Изменения",
+   "date": "2026-12-23",
+   "firstSeen": "2026-12-23T16:59:33+00:00",
+   "imageLocal": "assets/news/2727.jpg"
+  },
+  {
    "id": 2726,
    "url": "https://lostark.ru/news/2726-rezultaty-planovyh-tehnicheskih-rabot-22-12-2026",
    "title": "Результаты плановых технических работ 23.12.2026",
@@ -11,6 +22,17 @@
    "date": "2026-12-23",
    "firstSeen": "2026-12-23T09:51:14+00:00",
    "imageLocal": "assets/news/2726.jpg"
+  },
+  {
+   "id": 2725,
+   "url": "https://lostark.ru/news/2725-obnovlenie-igrovogo-magazina-23-dekabrya",
+   "title": "Обновление игрового магазина [23 декабря]",
+   "lead": "Ассортимент игрового магазина обновлен — не пропустите новые предложения!",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/4d4af1a6ef77fb1058015c33c93e0d05.jpg",
+   "category": "Изменения",
+   "date": "2026-12-23",
+   "firstSeen": "2026-12-23T16:59:33+00:00",
+   "imageLocal": "assets/news/2725.jpg"
   },
   {
    "id": 2724,
@@ -437,5 +459,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-23T09:51:14+00:00"
+ "checked": "2026-12-23T16:59:33+00:00"
 }
