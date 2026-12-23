@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2726,
+   "url": "https://lostark.ru/news/2726-rezultaty-planovyh-tehnicheskih-rabot-22-12-2026",
+   "title": "Результаты плановых технических работ 23.12.2026",
+   "lead": "Плановые технические работы завершены. Предлагаем ознакомиться со списком изменений.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/33298280a75ea79b22b3175565cb64c9.jpg",
+   "category": "Изменения",
+   "date": "2026-12-23",
+   "firstSeen": "2026-12-23T09:51:14+00:00",
+   "imageLocal": "assets/news/2726.jpg"
+  },
+  {
    "id": 2724,
    "url": "https://lostark.ru/news/2724-tehnicheskie-raboty-v-lost-ark-348",
    "title": "Технические работы в LOST ARK",
@@ -426,5 +437,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-22T17:30:41+00:00"
+ "checked": "2026-12-23T09:51:14+00:00"
 }
