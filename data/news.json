@@ -2,6 +2,16 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2722,
+   "url": "https://lostark.ru/news/2722-delimsya-planom-obnovleniy-29",
+   "title": "Делимся планом обновлений!",
+   "lead": "Узнайте первыми, какие перемены ожидают LOST ARK в первом квартале 2027 года!",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/1d1968e6537ac3b461635418cb109634.jpg",
+   "category": "Важное",
+   "date": "2026-12-24",
+   "firstSeen": "2026-12-24T09:18:38+00:00"
+  },
+  {
    "id": 2727,
    "url": "https://lostark.ru/news/2727-izmeneniya-v-assortimente-magazina-i-vnutriigrovyh-aktivnostyah",
    "title": "Изменения в ассортименте магазина и внутриигровых активностях",
@@ -459,5 +469,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-23T16:59:33+00:00"
+ "checked": "2026-12-24T09:18:38+00:00"
 }
