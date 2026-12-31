@@ -2,6 +2,17 @@
  "source": "https://lostark.ru/",
  "items": [
   {
+   "id": 2729,
+   "url": "https://lostark.ru/news/2729-prazdnichnyy-ostrov-illios-2",
+   "title": "Праздничный остров Иллиос",
+   "lead": "Уже скоро наступит 2027 год, а в мире Акрасии вас ждет сюрприз — праздничный остров Иллиос.",
+   "image": "https://static.vkplay.ru/chronos-public-ru-la-prod/site/news/ru/ad7068570315579b8178d95c03841da3.jpg",
+   "category": "События",
+   "date": "2026-12-31",
+   "firstSeen": "2026-12-31T21:01:45+00:00",
+   "imageLocal": "assets/news/2729.jpg"
+  },
+  {
    "id": 2728,
    "url": "https://lostark.ru/news/2728-marafon-schastlivyh-chasov-12",
    "title": "Марафон «Счастливых часов»!",
@@ -492,5 +503,5 @@
    "firstSeen": "2026-11-20T00:00:00+00:00"
   }
  ],
- "checked": "2026-12-30T11:14:35+00:00"
+ "checked": "2026-12-31T21:01:45+00:00"
 }
